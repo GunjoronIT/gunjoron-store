@@ -1,0 +1,37 @@
+{
+  "versionCode": 15,
+  "versionName": "8.0",
+  "required": false,
+  "apk": "https://github.com/GunjoronIT/gunjoron-store/releases/download/madrasa-management-v8.0/madrasa-management-8.0-15.apk",
+  "sha256": "874aca48033d49d0d4e55aa16576f9ffbf3b99c3c9dd95c748b0c30d4151d986",
+  "size": 760395,
+  "history": [
+    {
+      "code": 15,
+      "version": "8.0",
+      "date": "2027-01-02",
+      "notes": [
+        "নতুন সংস্করণ এলে অ্যাপ নিজেই জানাবে, অ্যাপের ভেতর থেকেই আপডেট করা যাবে",
+        "\"নতুন কী আছে\" পাতায় প্রতিটি সংস্করণের পরিবর্তন লেখা থাকবে",
+        "\"প্রিমিয়াম ও সাপোর্ট\" পাতা: বিকাশ, নগদ, ফোন ও ইমেইলে গুঞ্জরণ আইটির সাথে যোগাযোগ",
+        "এখনকার সব ফিচার আগের মতোই ফ্রি; আপনার কোনো তথ্য বদলাবে না"
+      ]
+    }
+  ],
+  "premium": {
+    "plans": [
+      {
+        "id": "m",
+        "name": "মাসিক",
+        "months": 1,
+        "price": 0
+      },
+      {
+        "id": "y",
+        "name": "বার্ষিক",
+        "months": 12,
+        "price": 0
+      }
+    ]
+  }
+}
